@@ -22,3 +22,11 @@ Aitab arusaada esimestest sammudest git keskkonna kasutamises.
 2. Vaata mis seal on
 3. Proovi kohaneda uue keskkonnaga ja intuitiivselt aimata mida saad teha
 
+
+
+
+
+\## Piirangud
+
+Minu projekt pole väga informatiivne, ning ei edasta piisavat infot kasutajale, et seda korrata täielikult.
+
