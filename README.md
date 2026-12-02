@@ -18,7 +18,7 @@ Aitab arusaada esimestest sammudest git keskkonna kasutamises.
 
 \## Kasutamine
 
-1. Ava projekt
+1. Ava projekt, ehk fail "README.md"
 2. Vaata mis seal on
 3. Proovi kohaneda uue keskkonnaga ja intuitiivselt aimata mida saad teha
 
